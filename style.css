@@ -329,14 +329,16 @@ body.light-mode .theme-toggle .dark-icon {
 
 .nav-links {
     display: flex;
-    gap: 2.5rem;
+    gap: 1.5rem;
 }
 
 .nav-links a {
     font-weight: 500;
+    font-size: 0.95rem;
     color: var(--text-muted);
     position: relative;
     padding: 0.5rem 0;
+    white-space: nowrap;
 }
 
 .nav-links a::after {
