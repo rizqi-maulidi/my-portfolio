@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Rizqi Maulidi</title>
+    <meta name="description" content="Contact information for Rizqi Maulidi.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=9">
+</head>
+
+<body>
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <nav id="navbar" class="glass-nav">
+        <div class="nav-container container">
+            <a href="index.html" class="logo">Rizqi <span>Maulidi.</span></a>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="organization.html">Organization</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="certifications.html">Certificates</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+                <div class="theme-toggle" id="themeToggle" title="Toggle Theme">
+                    <i class="fas fa-moon dark-icon"></i>
+                    <i class="fas fa-sun light-icon"></i>
+                </div>
+                <div class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+    <section id="contact" class="contact section page-section reveal active">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Get In <span class="gradient-text">Touch</span></h2>
+                <p>Have an exciting data problem to solve or want to chat? Reach out to me!</p>
+            </div>
+            <div class="contact-wrapper" style="max-width: 920px; margin: 0 auto;">
+                <div class="contact-info glass-panel">
+                    <div class="contact-header">
+                        <h3>Contact Information</h3>
+                        <p>Feel free to reach out through any of the platforms below.</p>
+                    </div>
+                    <div class="contact-grid">
+                        <a href="mailto:rizqimaulidi@gmail.com" class="contact-card">
+                            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                            <span class="contact-card-label">Email</span>
+                            <span class="contact-card-value">rizqimaulidi@gmail.com</span>
+                        </a>
+                        <a href="https://www.linkedin.com/in/rizqi-maulidi" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
+                            <span class="contact-card-label">LinkedIn</span>
+                            <span class="contact-card-value">linkedin.com/in/rizqi-maulidi</span>
+                        </a>
+                        <a href="https://github.com/rizqi-maulidi" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <div class="contact-card-icon"><i class="fab fa-github"></i></div>
+                            <span class="contact-card-label">GitHub</span>
+                            <span class="contact-card-value">github.com/rizqi-maulidi</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Rizqi Maulidi. All rights reserved.</p>
+            <p class="made-with">Designed & Built with <i class="fas fa-heart"></i> Data & AI.</p>
+        </div>
+    </footer>
+
+    <script src="script.js?v=2"></script>
+
+    <!-- Chatbot Widget -->
+    <button class="chat-toggle" id="chatToggle" title="Chat with RizqiBot">
+        <i class="fas fa-comment-dots"></i>
+        <i class="fas fa-times"></i>
+    </button>
+
+    <div class="chat-window" id="chatWindow">
+        <div class="chat-header">
+            <div class="chat-header-info">
+                <div class="chat-avatar"><i class="fas fa-robot"></i></div>
+                <div>
+                    <h4>RizqiBot</h4>
+                    <p>Portfolio AI Assistant</p>
+                </div>
+            </div>
+            <button class="chat-close" id="chatClose"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="chat-messages" id="chatMessages"></div>
+        <div class="chat-input-area">
+            <input type="text" id="chatInput" placeholder="Ask about Rizqi..." autocomplete="off">
+            <button class="chat-send" id="chatSend"><i class="fas fa-paper-plane"></i></button>
+        </div>
+    </div>
+
+    <script src="chatbot.js?v=2"></script>
+</body>
+
+</html>

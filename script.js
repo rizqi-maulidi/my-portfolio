@@ -78,6 +78,19 @@ document.addEventListener('DOMContentLoaded', () => {
     // 3. Navbar Effects
     const navbar = document.getElementById('navbar');
     const navLinks = document.querySelectorAll('.nav-links a');
+    const hasHashNav = Array.from(navLinks).some(link => {
+        const href = link.getAttribute('href') || '';
+        return href.startsWith('#');
+    });
+
+    // Multi-page active link detection
+    if (!hasHashNav) {
+        const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+        navLinks.forEach(link => {
+            const href = link.getAttribute('href') || '';
+            link.classList.toggle('active', href === currentPage);
+        });
+    }
     
     window.addEventListener('scroll', () => {
         // Sticky nav styling
@@ -87,24 +100,27 @@ document.addEventListener('DOMContentLoaded', () => {
             navbar.classList.remove('scrolled');
         }
 
-        // Active link highlighting
-        let current = '';
-        const sections = document.querySelectorAll('section, header');
-        
-        sections.forEach(section => {
-            const sectionTop = section.offsetTop;
-            const sectionHeight = section.clientHeight;
-            if (pageYOffset >= (sectionTop - 200)) {
-                current = section.getAttribute('id');
-            }
-        });
+        // Scrollspy active link highlighting only for single-page hash links
+        if (hasHashNav) {
+            let current = '';
+            const sections = document.querySelectorAll('section, header');
+            
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (window.scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
 
-        navLinks.forEach(link => {
-            link.classList.remove('active');
-            if (link.getAttribute('href').includes(current)) {
-                link.classList.add('active');
+            if (current) {
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if ((link.getAttribute('href') || '').includes(current)) {
+                        link.classList.add('active');
+                    }
+                });
             }
-        });
+        }
     });
 
     // 4. Mobile Menu Toggle

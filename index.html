@@ -5,13 +5,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rizqi Maulidi | Portfolio</title>
-    <meta name="description"
-        content="Rizqi Maulidi is a Data Scientist and Machine Learning Engineer passionate about unlocking insights and solving problems through Data and AI.">
+    <meta name="description" content="Rizqi Maulidi is a Data Scientist and Machine Learning Engineer passionate about unlocking insights and solving problems through Data and AI.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=8">
+    <link rel="stylesheet" href="style.css?v=11">
 </head>
 
 <body>
@@ -27,18 +26,16 @@
 
     <nav id="navbar" class="glass-nav">
         <div class="nav-container container">
-            <a href="#home" class="logo">Rizqi <span>Maulidi.</span></a>
+            <a href="index.html" class="logo">Rizqi <span>Maulidi.</span></a>
             <div class="nav-right">
                 <ul class="nav-links">
-                    <li><a href="#home" class="active">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#education">Education</a></li>
-                    <li><a href="#experience">Experience</a></li>
-                    <li><a href="#organization">Organization</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#certifications">Certificates</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="education.html">Education</a></li>
+                    <li><a href="experience.html">Experience</a></li>
+                    <li><a href="organization.html">Organization</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="certifications.html">Certificates</a></li>
+                    <li><a href="contact.html">Contact</a></li>
                 </ul>
                 <div class="theme-toggle" id="themeToggle" title="Toggle Theme">
                     <i class="fas fa-moon dark-icon"></i>
@@ -51,7 +48,8 @@
         </div>
     </nav>
 
-    <header id="home" class="hero section reveal">
+    <main>
+    <header id="home" class="hero section reveal active">
         <div class="container hero-content">
             <div class="hero-text">
                 <p class="greeting">Hi, I am</p>
@@ -61,7 +59,7 @@
                     Machine Learning Engineer &amp; Data Scientist with a Mathematics background (S.Mat. in Data Science). Experienced in building end-to-end data pipelines, statistical analyses, predictive models, and NLP/LLM-powered solutions (vLLM, LangChain) that deliver actionable business insights.
                 </p>
                 <div class="cta-group">
-                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="projects.html" class="btn btn-primary">View My Work</a>
                     <a href="static/CV_Rizqi Maulidi.pdf" target="_blank" class="btn btn-secondary"><i class="fas fa-download"></i> View CV</a>
                 </div>
             </div>
@@ -112,346 +110,42 @@
         </div>
     </section>
 
-    <section id="education" class="skills section reveal">
+    <section class="section explore-section reveal">
         <div class="container">
             <div class="section-title">
-                <h2>My <span class="gradient-text">Education</span></h2>
+                <h2>Explore <span class="gradient-text">Portfolio</span></h2>
             </div>
-            <div style="display: flex; flex-direction: column; gap: 2rem;">
-
-                <div class="glass-panel" style="padding: 2rem; border-radius: 20px;">
-                    <span class="tag" style="margin-bottom: 0.75rem; display: inline-block;">Formal Education</span>
-                    <h3 style="color: var(--primary); font-size: 1.5rem; margin-bottom: 0.35rem;">Syarif Hidayatullah State Islamic University Jakarta</h3>
-                    <p style="color: var(--text-muted); margin-bottom: 1rem; font-weight: 500;">Bachelor of Mathematics (S.Mat.) &ndash; Data Science Concentration &bull; GPA: 3.30/4.00 &bull; Aug 2021 &ndash; Feb 2025</p>
-                    <p style="color: var(--text-main); font-size: 0.95rem; line-height: 1.7;"><strong>Relevant Coursework:</strong> Data Mining, Exploratory Data Analysis, Optimization Methods, Linear Models, Mathematical Modeling, Algorithms and Data Structures, Introduction to Deep Learning, Calculus I &amp; II, Linear Algebra, Discrete Mathematics, Mathematical Statistics I &amp; II, Multivariate Statistics, Graph Theory.</p>
-                </div>
-
-                <div class="glass-panel" style="padding: 2rem; border-radius: 20px;">
-                    <span class="tag" style="margin-bottom: 0.75rem; display: inline-block;">Informal Education</span>
-                    <div style="margin-bottom: 1.75rem;">
-                        <h3 style="color: var(--primary); font-size: 1.35rem; margin-bottom: 0.35rem;">Titik Nol English Course</h3>
-                        <p style="color: var(--text-muted); margin-bottom: 0.75rem; font-weight: 500;">Kampung Inggris &bull; May 2025 &ndash; Jul 2025</p>
-                        <ul style="margin-left: 1.5rem; color: var(--text-main);">
-                            <li style="margin-bottom: 0.4rem;">Completed an intensive 3-month English program, progressing from Basic to Advanced level, focusing on writing, professional speaking, and reading.</li>
-                            <li>Enhanced communication skills for presenting data insights, writing reports, and collaborating in English-speaking environments.</li>
-                        </ul>
-                    </div>
-                    <div style="border-top: var(--border-glass); padding-top: 1.5rem;">
-                        <h3 style="color: var(--primary); font-size: 1.35rem; margin-bottom: 0.35rem;">Machine Learning Engineer Internship &ndash; Coding Camp powered by DBS Foundation</h3>
-                        <p style="color: var(--text-muted); margin-bottom: 0.75rem; font-weight: 500;">936 Hours Intensive Training &bull; High Distinction &bull; Feb 2025 &ndash; Jul 2025</p>
-                        <ul style="margin-left: 1.5rem; color: var(--text-main);">
-                            <li style="margin-bottom: 0.4rem;">Completed intensive training in Python, SQL, Git/GitHub, and foundational AI/machine learning workflows.</li>
-                            <li>Mastered data processing, EDA, data visualization, feature engineering, model tuning, and end-to-end ML workflows.</li>
-                        </ul>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="experience" class="skills section reveal">
-        <div class="container">
-            <div class="section-title">
-                <h2>Work <span class="gradient-text">Experience</span></h2>
-            </div>
-            <div style="display: flex; flex-direction: column; gap: 2rem;">
-                
-                <div class="glass-panel" style="padding: 2rem; border-radius: 20px;">
-                    <h3 style="color: var(--accent-primary); font-size: 1.5rem; margin-bottom: 0.5rem;">Machine Learning Engineer at Naradata ID (PT Semesta Mahadata Indonesia)</h3>
-                    <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-weight: 500;">Aug 2025 &ndash; Sep 2026</p>
-                    <img src="static/naradata_id_cover.jpg" alt="Naradata ID" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 12px; margin-bottom: 1.5rem;">
-                    <ul style="margin-left: 1.5rem; color: var(--text-color); margin-bottom: 1.5rem;">
-                        <li style="margin-bottom: 0.5rem;">Deployed and served local Large Language Models (Qwen) using vLLM to automate weekly analytical reporting workflows from large-scale text datasets, improving operational efficiency and reducing manual reporting effort.</li>
-                        <li style="margin-bottom: 0.5rem;">Developed and fine-tuned NLP models using Hugging Face Transformers (BERT) and LDA for sentiment classification, emotion detection, and topic modeling to extract structured insights from unstructured text data.</li>
-                        <li style="margin-bottom: 0.5rem;">Designed and implemented ETL pipelines, data validation, and exploratory data analysis (EDA) on large-scale text datasets to ensure high data quality and support downstream modeling workflows.</li>
-                        <li style="margin-bottom: 0.5rem;">Collaborated with clients and cross-functional teams to gather business and data requirements, define solution specifications, and maintain clear technical documentation.</li>
-                    </ul>
-                    <a href="https://www.linkedin.com/company/naradata-id/posts/?feedView=all" target="_blank" style="color: var(--accent-secondary); font-weight: 600; cursor: pointer;">View Detail <i class="fas fa-arrow-right"></i></a>
-                </div>
-
-                <div class="glass-panel" style="padding: 2rem; border-radius: 20px;">
-                    <h3 style="color: var(--accent-primary); font-size: 1.5rem; margin-bottom: 0.5rem;">Machine Learning Engineer Internship &ndash; Coding Camp powered by DBS Foundation</h3>
-                    <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-weight: 500;">Feb 2025 &ndash; Jul 2025</p>
-                    <img src="static/DBSCODINGCAMP.png" alt="Coding Camp" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 12px; margin-bottom: 1.5rem;">
-                    <ul style="margin-left: 1.5rem; color: var(--text-color); margin-bottom: 1.5rem;">
-                        <li style="margin-bottom: 0.5rem;">Completed 936 hours of intensive training in Python, SQL, Git/GitHub, and foundational AI/machine learning workflows, graduating with High Distinction.</li>
-                        <li style="margin-bottom: 0.5rem;">Mastered data processing, exploratory data analysis (EDA), and data visualization techniques using Python to extract actionable insights from structured and unstructured datasets.</li>
-                        <li style="margin-bottom: 0.5rem;">Built and evaluated applied machine learning and deep learning models, gaining hands-on experience in feature engineering, model tuning, and end-to-end ML workflows.</li>
-                        <li style="margin-bottom: 0.5rem;">Participated in instructor-led training (ILT) sessions focusing on business presentation, persuasive communication, adaptability, and cross-functional teamwork.</li>
-                    </ul>
-                    <a href="https://www.linkedin.com/company/coding-camp-powered-by-dbs-foundation/posts/?feedView=all" target="_blank" style="color: var(--accent-secondary); font-weight: 600; cursor: pointer;">View Detail <i class="fas fa-arrow-right"></i></a>
-                </div>
-
-                <div class="glass-panel" style="padding: 2rem; border-radius: 20px;">
-                    <h3 style="color: var(--accent-primary); font-size: 1.5rem; margin-bottom: 0.5rem;">Data Scientist Internship at taudata Analytics</h3>
-                    <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-weight: 500;">Mar 2024 &ndash; Nov 2024</p>
-                    <img src="static/taudata-cover.jpg" alt="Taudata" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 12px; margin-bottom: 1.5rem;">
-                    <ul style="margin-left: 1.5rem; color: var(--text-color); margin-bottom: 1.5rem;">
-                        <li style="margin-bottom: 0.5rem;">Analyzed large-scale social media datasets within the Brand Monitoring division to track public sentiment and emerging trends across top-selling car brands in Indonesia, resulting in a published research paper on ResearchGate.</li>
-                        <li style="margin-bottom: 0.5rem;">Conducted Aspect-Based Sentiment Analysis (ABSA) to extract and categorize customer feedback into structured, granular insights regarding specific automotive features.</li>
-                        <li style="margin-bottom: 0.5rem;">Utilized Python and BERT models to preprocess, clean, and classify unstructured Indonesian text data with high precision.</li>
-                        <li style="margin-bottom: 0.5rem;">Developed interactive dashboard using Tableau for automotive competitor analysis, translating data into actionable insights.</li>
-                    </ul>
-                    <a href="https://www.linkedin.com/in/rizqi-maulidi" target="_blank" style="color: var(--accent-secondary); font-weight: 600; cursor: pointer;">View Detail <i class="fas fa-arrow-right"></i></a>
-                </div>
-
-                <div class="glass-panel" style="padding: 2rem; border-radius: 20px;">
-                    <h3 style="color: var(--accent-primary); font-size: 1.5rem; margin-bottom: 0.5rem;">Data Analyst Internship at BMKG</h3>
-                    <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-weight: 500;">Jan 2024 &ndash; Feb 2024</p>
-                    <img src="static/bmkglogo.png" alt="BMKG" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 12px; margin-bottom: 1.5rem; background-color: white;">
-                    <ul style="margin-left: 1.5rem; color: var(--text-color); margin-bottom: 1.5rem;">
-                        <li style="margin-bottom: 0.5rem;">Built a logistic regression model in R to predict rainfall as part of the Climate Early Warning System initiative.</li>
-                        <li style="margin-bottom: 0.5rem;">Preprocessed climate datasets by classifying wet and dry months and conducted hypothesis testing to optimize model performance.</li>
-                        <li style="margin-bottom: 0.5rem;">Delivered interpretable results and contributed to improving the accuracy of early warning climate predictions.</li>
-                    </ul>
-                    <a href="https://www.linkedin.com/in/rizqi-maulidi" target="_blank" style="color: var(--accent-secondary); font-weight: 600; cursor: pointer;">View Detail <i class="fas fa-arrow-right"></i></a>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="organization" class="skills section reveal">
-        <div class="container">
-            <div class="section-title">
-                <h2>Organization <span class="gradient-text">Experiences</span></h2>
-            </div>
-            <div style="display: flex; flex-direction: column; gap: 2rem;">
-
-                <div class="glass-panel" style="padding: 2rem; border-radius: 20px;">
-                    <h3 style="color: var(--accent-primary); font-size: 1.5rem; margin-bottom: 0.5rem;">Staff of RELASI (Relawan Sosial dan Syiar Organisasi) Department &ndash; HIMATIKA</h3>
-                    <p style="color: var(--text-muted); margin-bottom: 1.5rem; font-weight: 500;">Mar 2022 &ndash; Mar 2023</p>
-                    <img src="static/himatikabanner.png" alt="HIMATIKA RELASI" style="width: 100%; max-height: 250px; object-fit: contain; border-radius: 12px; margin-bottom: 1.5rem; background-color: white; padding: 0.5rem;">
-                    <ul style="margin-left: 1.5rem; color: var(--text-color); margin-bottom: 1.5rem;">
-                        <li style="margin-bottom: 0.5rem;">Contributed to organizing spiritual and social programs for Mathematics students, focusing on Islamic values and community service.</li>
-                        <li style="margin-bottom: 0.5rem;">Assisted in planning and executing key programs such as INSAN (Inspirasi Ramadhan), Kajian HIMATIKA, and GAUS (Galang Amal Untuk Sesama) to foster religious awareness and social responsibility.</li>
-                        <li style="margin-bottom: 0.5rem;">Participated in collaborative initiatives like Sharing With Alumni and HIMATIKA Mengajar, bridging connections between students, alumni, and the broader community.</li>
-                        <li style="margin-bottom: 0.5rem;">Supported the development of inter-organizational relations through events aimed at enhancing communication and collaboration among student bodies.</li>
-                    </ul>
-                    <a href="https://www.linkedin.com/in/rizqi-maulidi" target="_blank" rel="noopener noreferrer" style="color: var(--accent-secondary); font-weight: 600; cursor: pointer;">View Detail <i class="fas fa-arrow-right"></i></a>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="projects" class="projects section reveal">
-        <div class="container">
-            <div class="section-title">
-                <h2>Featured <span class="gradient-text">Projects</span></h2>
-            </div>
-            <div class="projects-grid">
-                
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/Adopt House.png" alt="Adopt House" style="max-height: 100%; max-width: 100%; object-fit: contain;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <div class="project-tags">
-                            <span class="tag">Recommendation</span>
-                            <span class="tag">Image Classification</span>
-                        </div>
-                        <h3>Adopt House</h3>
-                        <p style="flex-grow: 1;">Led a cross-functional team of full-stack and ML engineers to deliver an AI-powered pet adoption platform (Coding Camp capstone powered by DBS Foundation), integrating content-based recommendation and image classification models.</p>
-                        <a href="https://github.com/capstoneadoptpet" target="_blank" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/Customer_Churn_Prediction_Models_in_Machine_Learning.png" alt="Customer Churn" style="max-height: 100%; max-width: 100%; object-fit: contain;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <div class="project-tags">
-                            <span class="tag">Random Forest</span>
-                            <span class="tag">XGBoost</span>
-                            <span class="tag">SMOTE</span>
-                        </div>
-                        <h3>Churn Prediction</h3>
-                        <p style="flex-grow: 1;">Developed a customer churn prediction system for telecommunications using Random Forest and XGBoost with hyperparameter tuning and SMOTE, achieving 91% accuracy and 0.8843 ROC-AUC score.</p>
-                        <a href="https://github.com/rizqi-maulidi/Churn-Prediction" target="_blank" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/olishproject.png" alt="Olist Ecommerce" style="max-height: 100%; max-width: 100%; object-fit: contain;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <div class="project-tags">
-                            <span class="tag">Data Analysis</span>
-                            <span class="tag">Streamlit</span>
-                            <span class="tag">Python</span>
-                        </div>
-                        <h3>Olist Ecommerce Analysis</h3>
-                        <p style="flex-grow: 1;">Conducted in-depth exploratory and advanced analytics on Brazil's Olist ecommerce dataset using Python and Streamlit to generate strategic business insights.</p>
-                        <a href="https://github.com/rizqi-maulidi/-Olist-Ecommerce-Analysis" target="_blank" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/gojeksentimen.png" alt="Gojek Sentiment" style="max-height: 100%; max-width: 100%; object-fit: contain;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <div class="project-tags">
-                            <span class="tag">NLP</span>
-                            <span class="tag">LSTM</span>
-                            <span class="tag">Transformer</span>
-                        </div>
-                        <h3>Sentiment Analysis Gojek</h3>
-                        <p style="flex-grow: 1;">Performed end-to-end sentiment analysis on Gojek Play Store reviews with Indonesian text preprocessing, lexicon-based labeling, and LSTM/Transformer models (92.41% test accuracy).</p>
-                        <a href="https://github.com/rizqi-maulidi/Sentiment_Analysis_Gojek" target="_blank" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/studyrecom.png" alt="Study Recommendation" style="max-height: 100%; max-width: 100%; object-fit: contain;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <div class="project-tags">
-                            <span class="tag">Recommendation System</span>
-                            <span class="tag">Cosine Similarity</span>
-                        </div>
-                        <h3>Study Recommendation</h3>
-                        <p style="flex-grow: 1;">Developed a hybrid content-based recommendation system to suggest suitable academic study fields for students based on scores and aspirations.</p>
-                        <a href="https://github.com/rizqi-maulidi/Recomendation-System" target="_blank" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/udemy.png" alt="Course Segmentation" style="max-height: 100%; max-width: 100%; object-fit: contain;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <div class="project-tags">
-                            <span class="tag">KMeans</span>
-                            <span class="tag">KNN</span>
-                            <span class="tag">SVM</span>
-                        </div>
-                        <h3>Course Segmentation &amp; Classification</h3>
-                        <p style="flex-grow: 1;">Built a two-stage ML pipeline on 13,600+ Udemy courses using K-Means clustering (0.7824 Silhouette Score) and Naive Bayes/SVM/KNN classifiers (99.33% cross-validation accuracy).</p>
-                        <a href="https://github.com/rizqi-maulidi/Course-Segmentation-Udemy" target="_blank" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/Hospital-Image.png" alt="Streamlining Hospital Operations" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <div class="project-tags">
-                            <span class="tag">Business Analysis</span>
-                            <span class="tag">BRD</span>
-                            <span class="tag">Process Modeling</span>
-                        </div>
-                        <h3>Streamlining Hospital Operations</h3>
-                        <p style="flex-grow: 1;">Conducted an end-to-end business analysis for hospital wait-time bottlenecks, authoring a BRD, stakeholder/gap analysis, EMR &amp; e-prescribing assessment, As-Is/To-Be Lucidchart flows, and KPI metrics.</p>
-                        <a href="https://github.com/rizqi-maulidi/hospital-operations-business-analysis" target="_blank" class="project-link">View Project <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <section id="certifications" class="projects section reveal">
-        <div class="container">
-            <div class="section-title">
-                <h2>All <span class="gradient-text">Certifications</span></h2>
-            </div>
-            <div class="projects-grid">
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/Introduction to Business Analysis.png" alt="Introduction to Business Analysis" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <h3>Introduction to Business Analysis</h3>
-                        <p style="flex-grow: 1;">IBM &bull; November 2026. Covered business analysis fundamentals, stakeholder engagement, requirements gathering, and process improvement workflows.</p>
-                        <a href="https://www.coursera.org/account/accomplishments/verify/HX6653IT6V6M" target="_blank" class="project-link">View Detail <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/Data Science Foundation Udemy 2.jpeg" alt="Data Science Foundation" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <h3>Data Science Foundation</h3>
-                        <p style="flex-grow: 1;">Udemy &bull; July 2025. Covered foundational concepts in data science, statistical analysis, data preparation, and analytical workflows.</p>
-                        <a href="https://www.udemy.com/certificate/UC-ee63209f-89aa-43fd-9452-d5cabe25fe04/" target="_blank" class="project-link">View Detail <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/Machine Learning Terapan.png" alt="Applied Machine Learning" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <h3>Applied Machine Learning</h3>
-                        <p style="flex-grow: 1;">Dicoding &bull; June 2025. Completed 25+ hours of courses on ML system design, project deployment, and case studies in predictive analytics, sentiment analysis, and recommendation.</p>
-                        <a href="https://www.dicoding.com/certificates/L4PQEN69OPO1" target="_blank" class="project-link">View Detail <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/Belajar Analisis Data dengan Python.png" alt="Data Analysis with Python" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <h3>Data Analysis with Python</h3>
-                        <p style="flex-grow: 1;">Completed 22+ hours of Dicoding courses on data analysis fundamentals, wrangling, EDA, data visualization, and interactive dashboard development with Streamlit.</p>
-                        <a href="https://www.dicoding.com/certificates/ERZRE7ROWXYV" target="_blank" class="project-link">View Detail <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/Database Design & Database Programming with SQL.png" alt="SQL Programming" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <h3>Database Design &amp; SQL</h3>
-                        <p style="flex-grow: 1;">Digital Talent Scholarship &bull; September 2024. Completed 180 hours of training in Database Design and SQL Programming through the Talent Scouting Academy.</p>
-                        <a href="https://digitalent.komdigi.go.id/pelatihan/7340" target="_blank" class="project-link">View Detail <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/fundapreprosdata.png" alt="Data Processing Fundamentals" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <h3>Data Processing Fundamentals</h3>
-                        <p style="flex-grow: 1;">Dicoding &bull; May 2025. Completed a 60-hour training program focused on data preparation and processing using Python, including ETL pipelines and software engineering best practices.</p>
-                        <a href="https://www.dicoding.com/certificates/L4PQE07MOPO1" target="_blank" class="project-link">View Detail <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/fundaldepplearn.png" alt="Deep Learning Fundamentals" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <h3>Deep Learning Fundamentals</h3>
-                        <p style="flex-grow: 1;">Completed a 90-hour program on deep learning for text and image data, covering NLP, computer vision, time series, and recommendation systems.</p>
-                        <a href="https://www.dicoding.com/certificates/72ZD5W6J6ZYW" target="_blank" class="project-link">View Detail <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
-                <div class="project-card glass-panel card-hover" style="display: flex; flex-direction: column;">
-                    <div style="height: 200px; padding: 1rem; background: rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: center;">
-                        <img src="static/git&github.png" alt="Git Basics with GitHub" style="max-height: 100%; max-width: 100%; object-fit: contain; border-radius: 8px;">
-                    </div>
-                    <div class="project-info" style="flex-grow: 1; display: flex; flex-direction: column;">
-                        <h3>Git Basics with GitHub</h3>
-                        <p style="flex-grow: 1;">Completed a 15-hour course on Git and GitHub for code and data management, focusing on version control, branching, collaboration, and pull requests.</p>
-                        <a href="https://www.dicoding.com/certificates/MRZMN8M8KPYQ" target="_blank" class="project-link">View Detail <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </div>
-
+            <div class="explore-grid">
+                <a href="education.html" class="explore-card glass-panel card-hover">
+                    <div class="explore-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Education</h3>
+                    <p>Formal degree, coursework, and informal training.</p>
+                </a>
+                <a href="experience.html" class="explore-card glass-panel card-hover">
+                    <div class="explore-icon"><i class="fas fa-briefcase"></i></div>
+                    <h3>Experience</h3>
+                    <p>Work experience in ML Engineering &amp; Data Science.</p>
+                </a>
+                <a href="organization.html" class="explore-card glass-panel card-hover">
+                    <div class="explore-icon"><i class="fas fa-users"></i></div>
+                    <h3>Organization</h3>
+                    <p>Student organization &amp; community programs.</p>
+                </a>
+                <a href="projects.html" class="explore-card glass-panel card-hover">
+                    <div class="explore-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>Projects</h3>
+                    <p>End-to-end ML, NLP, analytics, and BA case studies.</p>
+                </a>
+                <a href="certifications.html" class="explore-card glass-panel card-hover">
+                    <div class="explore-icon"><i class="fas fa-certificate"></i></div>
+                    <h3>Certificates</h3>
+                    <p>Verified credentials from IBM, Udemy, Dicoding &amp; DTS.</p>
+                </a>
+                <a href="contact.html" class="explore-card glass-panel card-hover">
+                    <div class="explore-icon"><i class="fas fa-envelope"></i></div>
+                    <h3>Contact</h3>
+                    <p>Reach out via Email, LinkedIn, or GitHub.</p>
+                </a>
             </div>
         </div>
     </section>
@@ -505,40 +199,7 @@
             </div>
         </div>
     </section>
-
-    <section id="contact" class="contact section reveal">
-        <div class="container">
-            <div class="section-title text-center">
-                <h2>Get In <span class="gradient-text">Touch</span></h2>
-                <p>Have an exciting data problem to solve or want to chat? Reach out to me!</p>
-            </div>
-            <div class="contact-wrapper" style="max-width: 920px; margin: 0 auto;">
-                <div class="contact-info glass-panel">
-                    <div class="contact-header">
-                        <h3>Contact Information</h3>
-                        <p>Feel free to reach out through any of the platforms below.</p>
-                    </div>
-                    <div class="contact-grid">
-                        <a href="mailto:rizqimaulidi@gmail.com" class="contact-card">
-                            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
-                            <span class="contact-card-label">Email</span>
-                            <span class="contact-card-value">rizqimaulidi@gmail.com</span>
-                        </a>
-                        <a href="https://www.linkedin.com/in/rizqi-maulidi" target="_blank" rel="noopener noreferrer" class="contact-card">
-                            <div class="contact-card-icon"><i class="fab fa-linkedin-in"></i></div>
-                            <span class="contact-card-label">LinkedIn</span>
-                            <span class="contact-card-value">linkedin.com/in/rizqi-maulidi</span>
-                        </a>
-                        <a href="https://github.com/rizqi-maulidi" target="_blank" rel="noopener noreferrer" class="contact-card">
-                            <div class="contact-card-icon"><i class="fab fa-github"></i></div>
-                            <span class="contact-card-label">GitHub</span>
-                            <span class="contact-card-value">github.com/rizqi-maulidi</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    </main>
 
     <footer class="footer">
         <div class="container">
@@ -547,7 +208,7 @@
         </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
 
     <!-- Chatbot Widget -->
     <button class="chat-toggle" id="chatToggle" title="Chat with RizqiBot">
