@@ -14,80 +14,100 @@ const GEMINI_API_URL = `https://generativelanguage.googleapis.com/v1beta/models/
 const KNOWLEDGE_BASE = `
 === PERSONAL INFO ===
 Name: Rizqi Maulidi
-Role: Data Scientist & Machine Learning Engineer
+Role: Machine Learning Engineer & Data Scientist
 Location: Jakarta, Indonesia
 Email: rizqimaulidi@gmail.com
+Portfolio: https://rizqi-maulidi.github.io/my-portfolio/
 GitHub: https://github.com/rizqi-maulidi
 LinkedIn: https://www.linkedin.com/in/rizqi-maulidi
 
-=== ABOUT ===
-Data Scientist and Machine Learning Engineer with a Mathematics background and hands-on experience in building end-to-end machine learning solutions. Skilled in Python, SQL, and ML frameworks such as Scikit-learn and TensorFlow for data preprocessing, modeling, and evaluation. Passionate about transforming data into actionable insights and intelligent systems that support data-driven decision making.
+=== SUMMARY ===
+Machine Learning Engineer & Data Scientist with a strong mathematical foundation (S.Mat. in Data Science) and hands-on experience building end-to-end data pipelines, statistical analyses, predictive models, and NLP/LLM-powered solutions (vLLM, LangChain). Skilled in working with both structured and unstructured datasets using Python and SQL, automating analytical reporting, and delivering actionable business insights through data visualization (Tableau). Experienced in translating business requirements into practical data-driven solutions and collaborating with cross-functional teams and clients.
 
 === EDUCATION ===
-1. UIN Syarif Hidayatullah Jakarta - Bachelor of Mathematics with Data Science concentration (2021 - 2025)
-2. SMAN 44 JAKARTA - Department of Mathematics and Natural Sciences (2017 - 2021)
+1. Syarif Hidayatullah State Islamic University Jakarta (Aug 2021 - Feb 2025)
+   - Bachelor of Mathematics (S.Mat.) - GPA: 3.30/4.00
+   - Concentration in Data Science
+   - Relevant Coursework: Data Mining, Exploratory Data Analysis, Optimization Methods, Linear Models, Mathematical Modeling, Algorithms and Data Structures, Introduction to Deep Learning, Calculus I & II, Linear Algebra, Discrete Mathematics, Mathematical Statistics I & II, Multivariate Statistics, Graph Theory.
+
+=== INFORMAL EDUCATION ===
+1. Titik Nol English Course (May 2025 - Jul 2025)
+   - Intensive 3-month English program at Kampung Inggris (Basic to Advanced), focusing on writing, professional speaking, and reading.
+2. Machine Learning Engineer Internship at Coding Camp powered by DBS Foundation (Feb 2025 - Jul 2025)
+   - Completed 936 hours of intensive training in Python, SQL, Git/GitHub, and foundational AI/machine learning workflows, graduating with High Distinction.
 
 === SKILLS ===
-Programming Languages: Python, R, JavaScript, SQL
-Data Visualization: Tableau, Power BI, Streamlit, Matplotlib, Seaborn
-Database: PostgreSQL, MongoDB
-ML Frameworks: TensorFlow, Scikit-learn, Keras
-Tools: Git & GitHub, Docker
-NLP: Sentiment Analysis, ABSA, BERT, LSTM, Transformer
+Languages: English, Indonesian
+Programming Languages: Python, SQL, R
+ML/DL Frameworks: TensorFlow, PyTorch, LangChain, Scikit-learn, Hugging Face/Transformers, vLLM
+Data Visualization: Tableau, Power BI, Microsoft Excel
+Databases: MySQL, PostgreSQL, MongoDB
+Monitoring & Tools: Grafana, Git, GitHub, Google Colab, Visual Studio Code
+Techniques: Data Analysis, Data Visualization, Web Scraping, Machine Learning, NLP, Deep Learning
+
+=== CURRENT STATUS ===
+Rizqi recently completed his role as a Machine Learning Engineer at Naradata ID (PT Semesta Mahadata Indonesia) at the end of September 2026.
+Currently, Rizqi is actively upskilling by pursuing several certifications to support and advance his career (lifelong learner).
+NOTE: He is NO LONGER actively employed at Naradata ID. If asked where Rizqi currently works, clearly explain that he recently completed his tenure at Naradata ID at the end of September 2026 and is currently focusing on upskilling through certifications (lifelong learner).
 
 === WORK EXPERIENCE ===
-1. Machine Learning Engineer at Naradata ID (Aug 2025 - Present)
-   - Designed and implemented data pipelines to ingest and preprocess large-scale Indonesian social media data.
-   - Developed and fine-tuned Transformer-based models (BERT) for sentiment, emotion, and topic classification (>90% accuracy).
-   - Built a Retrieval-Augmented Generation (RAG) chatbot integrated into a web-based monitoring platform.
-   - Conducted EDA and social network analysis (SNA) to identify influence patterns and community clusters.
-   - Collaborated with cross-functional teams to translate business requirements into ML solutions.
+1. Machine Learning Engineer at Naradata ID (PT Semesta Mahadata Indonesia) (Aug 2025 - Sep 2026, Completed)
+   - Deployed and served local Large Language Models (Qwen) using vLLM to automate weekly analytical reporting workflows from large-scale text datasets, improving operational efficiency and reducing manual reporting effort.
+   - Developed and fine-tuned NLP models using Hugging Face Transformers (BERT) and LDA for sentiment classification, emotion detection, and topic modeling to extract structured insights from unstructured text data.
+   - Designed and implemented ETL pipelines, data validation, and exploratory data analysis (EDA) on large-scale text datasets to ensure high data quality and support downstream modeling workflows.
+   - Collaborated with clients and cross-functional teams to gather business and data requirements, define solution specifications, and maintain clear technical documentation.
 
-2. Machine Learning Engineer - Coding Camp 2025 powered by DBS Foundation (Feb 2025 - Jun 2025)
-   - Completed 936 hours of training in Python, Data Analysis, SQL, Machine Learning, Deep Learning, and Deployment.
-   - Analyzed Olist Ecommerce data to uncover revenue, satisfaction, and demand trends.
-   - Developed a Gojek sentiment analysis app using LSTM and Transformer models (92.41% accuracy).
-   - Built a churn prediction model to identify at-risk customers.
-   - Designed a recommendation system with collaborative and content-based filtering.
-   - Deployed full-stack ML apps with modular architecture.
+2. Machine Learning Engineer Internship - Coding Camp powered by DBS Foundation (Feb 2025 - Jul 2025)
+   - Completed 936 hours of intensive training in Python, SQL, Git/GitHub, and foundational AI/machine learning workflows, graduating with High Distinction.
+   - Mastered data processing, exploratory data analysis (EDA), and data visualization techniques using Python to extract actionable insights from structured and unstructured datasets.
+   - Built and evaluated applied machine learning and deep learning models, gaining hands-on experience in feature engineering, model tuning, and end-to-end ML workflows.
+   - Participated in instructor-led training (ILT) sessions focusing on business presentation, persuasive communication, adaptability, and cross-functional teamwork.
 
-3. Data Scientist at Taudata Analytics (Mar 2024 - Nov 2024)
-   - Worked in the Brand Monitoring division for the automotive industry.
-   - Conducted NLP project using Aspect-Based Sentiment Analysis (ABSA) on social media data.
-   - Fine-tuned a BERT-based model on labeled Indonesian automotive data.
-   - Created sentiment analysis and visualizations for Indonesia's top 5 car brands in 2023.
+3. Data Scientist Internship at taudata Analytics (Mar 2024 - Nov 2024)
+   - Analyzed large-scale social media datasets within the Brand Monitoring division to track public sentiment and emerging trends across top-selling car brands in Indonesia, resulting in a published research paper on ResearchGate.
+   - Conducted Aspect-Based Sentiment Analysis (ABSA) to extract and categorize customer feedback into structured, granular insights regarding specific automotive features.
+   - Utilized Python and BERT models to preprocess, clean, and classify unstructured Indonesian text data with high precision.
+   - Developed interactive dashboard using Tableau for automotive competitor analysis, translating data into actionable insights.
 
-4. Junior Data Analyst at BMKG (Jan 2024 - Feb 2024)
-   - Built a logistic regression model in R to predict rainfall for Climate Early Warning System (CEWS).
-   - Preprocessed climate datasets and conducted hypothesis testing to optimize model performance.
+4. Data Analyst Internship at BMKG (Jan 2024 - Feb 2024)
+   - Built a logistic regression model in R to predict rainfall as part of the Climate Early Warning System initiative.
+   - Preprocessed climate datasets by classifying wet and dry months and conducted hypothesis testing to optimize model performance.
+   - Delivered interpretable results and contributed to improving the accuracy of early warning climate predictions.
 
-5. Staff, Department RELASI at HIMATIKA (Mar 2023 - Mar 2024)
-   - Organized spiritual and social programs for Mathematics students.
-   - Planned and executed programs: INSAN, Kajian HIMATIKA, GAUS, Sharing With Alumni.
+=== ORGANIZATION EXPERIENCE ===
+Staff of RELASI (Relawan Sosial dan Syiar Organisasi) Department, HIMATIKA (Mar 2022 - Mar 2023)
+- Contributed to organizing spiritual and social programs for Mathematics students, focusing on Islamic values and community service.
+- Assisted in planning and executing programs: INSAN (Inspirasi Ramadhan), Kajian HIMATIKA, and GAUS (Galang Amal Untuk Sesama).
+- Participated in collaborative initiatives: Sharing With Alumni and HIMATIKA Mengajar.
+- Supported inter-organizational relations among student bodies.
 
 === PROJECTS ===
-1. Adopt House - Full-stack web-based pet adoption platform. Led as Project Manager, integrating content-based recommendation and image classification models. Coordinated frontend, backend, and ML divisions. (GitHub: https://github.com/capstoneadoptpet)
+1. Churn Prediction - Customer churn prediction system for telecommunications using Random Forest and XGBoost with hyperparameter tuning and SMOTE, achieving 91% accuracy and 0.8843 ROC-AUC score with the Tuned Random Forest model. (GitHub: https://github.com/rizqi-maulidi/Churn-Prediction)
 
-2. Customer Churn Prediction - Churn prediction system for telecommunications using Random Forest and XGBoost with SMOTE, achieving 91% accuracy and 0.8843 ROC-AUC score. (GitHub: https://github.com/rizqi-maulidi/Flood-Prediction-Exercise)
+2. Course Segmentation & Classification - Two-stage ML pipeline on 13,600+ Udemy courses using K-Means clustering (validated via Elbow method and PCA, 0.7824 Silhouette Score) into 3 market tiers, plus Naive Bayes, SVM, and KNN classifiers reaching 99.33% cross-validation accuracy. (GitHub: https://github.com/rizqi-maulidi/Course-Segmentation-Udemy)
 
-3. Olist Ecommerce Analysis - In-depth analytics on Brazil's Olist ecommerce dataset using Python and Streamlit for revenue, customer satisfaction, geospatial distribution, and RFM segmentation. (GitHub: https://github.com/rizqi-maulidi/-Olist-Ecommerce-Analysis)
+3. Sentiment Analysis Indonesian Gojek App - End-to-end sentiment analysis on Gojek app reviews scraped from Google Play Store, including EDA, Indonesian text preprocessing, lexicon-based sentiment labeling, and deep learning models (LSTM and Transformer) achieving 92.41% test accuracy. (GitHub: https://github.com/rizqi-maulidi/Sentiment_Analysis_Gojek)
 
-4. Sentiment Analysis Indonesian Gojek App - Sentiment analysis on Gojek app reviews from Play Store using LSTM and Transformer models achieving 92.41% test accuracy. (GitHub: https://github.com/rizqi-maulidi/Sentiment_Analysis_Gojek)
+4. Adopt House - Led a cross-functional team of full-stack and ML engineers to architect and deliver an AI-powered pet adoption platform (Coding Camp capstone powered by DBS Foundation), integrating content-based recommendation and image classification models. (GitHub: https://github.com/capstoneadoptpet)
 
-5. Study Recommendation - Hybrid content-based recommendation system for academic study fields using cosine similarity and rule-based profiling (25.11% accuracy). (GitHub: https://github.com/rizqi-maulidi/Recomendation-System)
+5. Streamlining Hospital Operations (Business Analysis Capstone) - End-to-end business analysis for a medium-sized hospital to resolve wait-time bottlenecks and communication delays. Authored a BRD, stakeholder/gap analysis, EMR & e-prescribing technology assessment, As-Is/To-Be process flows in Lucidchart, and post-implementation KPI metrics. (GitHub: https://github.com/rizqi-maulidi/hospital-operations-business-analysis)
 
-6. Udemy Course Segmentation - Segmented 13,608 Udemy courses using KMeans clustering into 3 segments. Built KNN, SVM, and Naive Bayes classifiers for automated segmentation. (GitHub: https://github.com/rizqi-maulidi/Course-Segmentation-Udemy)
+6. Olist Ecommerce Analysis - In-depth analytics on Brazil's Olist ecommerce dataset using Python and Streamlit for revenue, customer satisfaction, geospatial distribution, and RFM segmentation. (GitHub: https://github.com/rizqi-maulidi/-Olist-Ecommerce-Analysis)
+
+7. Study Recommendation - Hybrid content-based recommendation system for academic study fields using cosine similarity and rule-based profiling. (GitHub: https://github.com/rizqi-maulidi/Recomendation-System)
 
 === CERTIFICATIONS ===
-1. Applied Machine Learning - Dicoding (25+ hours)
-2. Data Analysis with Python - Dicoding (22+ hours)
-3. Database Design & SQL Programming - Digital Talent Scholarship 2024 (180 hours)
-4. Data Processing Fundamentals - Dicoding (60 hours)
-5. Deep Learning Fundamentals - Dicoding (90 hours)
-6. Basics of AI - Dicoding (10 hours)
-7. Git Basics with GitHub - Dicoding (15 hours)
-8. Basic SQL - Dicoding (11 hours)
-9. Programming Basic for Software Developer - Dicoding (9 hours)
+1. Introduction to Business Analysis - IBM (November 2026) (Certificate: https://www.coursera.org/account/accomplishments/verify/HX6653IT6V6M)
+2. Data Science Foundation - Udemy (July 2025) (Certificate: https://www.udemy.com/certificate/UC-ee63209f-89aa-43fd-9452-d5cabe25fe04/)
+3. Applied Machine Learning - Dicoding (June 2025)
+4. Data Processing Fundamentals - Dicoding (May 2025)
+5. Database Design & Database Programming with SQL - Digital Talent Scholarship (September 2024)
+6. Data Analysis with Python - Dicoding (22+ hours)
+7. Deep Learning Fundamentals - Dicoding (90 hours)
+8. Git Basics with GitHub - Dicoding (15 hours)
+9. Basics of AI - Dicoding (10 hours)
+10. Basic SQL - Dicoding (11 hours)
+11. Programming Basic for Software Developer - Dicoding (9 hours)
 
 === CONTACT ===
 Email: rizqimaulidi@gmail.com
@@ -114,6 +134,7 @@ RULES:
 5. When mentioning projects or links, include the GitHub URLs if available.
 6. Format responses nicely with line breaks for readability.
 7. When the user asks for CV, resume, or curriculum vitae, ALWAYS include this exact text in your response: [CV_DOWNLOAD] — this is a special token that will be replaced by a CV preview widget.
+8. When asked where Rizqi currently works, do NOT say he currently works at Naradata ID; state that he recently completed his tenure there at the end of September 2026 and is now focusing on upskilling through certifications (lifelong learner).
 
 KNOWLEDGE BASE:
 ${KNOWLEDGE_BASE}`;
@@ -203,7 +224,7 @@ async function sendMessage() {
 // CALL GEMINI API
 // ============================================
 async function callGeminiAPI(userMessage) {
-    const requestBody = {
+    const baseRequestBody = {
         system_instruction: {
             parts: [{ text: SYSTEM_PROMPT }]
         },
@@ -212,7 +233,7 @@ async function callGeminiAPI(userMessage) {
             temperature: 0.7,
             topK: 40,
             topP: 0.95,
-            maxOutputTokens: 1024,
+            maxOutputTokens: 2048,
         },
         safetySettings: [
             { category: "HARM_CATEGORY_HARASSMENT", threshold: "BLOCK_MEDIUM_AND_ABOVE" },
@@ -227,6 +248,15 @@ async function callGeminiAPI(userMessage) {
     
     for (const model of models) {
         const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${GEMINI_API_KEY}`;
+        const requestBody = model.startsWith('gemini-2.5')
+            ? {
+                ...baseRequestBody,
+                generationConfig: {
+                    ...baseRequestBody.generationConfig,
+                    thinkingConfig: { thinkingBudget: 0 }
+                }
+            }
+            : baseRequestBody;
         console.log(`[RizqiBot] Trying model: ${model}`);
         
         try {
@@ -243,8 +273,16 @@ async function callGeminiAPI(userMessage) {
             }
 
             const data = await response.json();
+            const candidate = data.candidates?.[0];
+            if (candidate?.finishReason && candidate.finishReason !== 'STOP') {
+                console.warn(`[RizqiBot] Model ${model} finishReason: ${candidate.finishReason}`);
+            }
+            const text = (candidate?.content?.parts || [])
+                .filter(part => !part.thought && typeof part.text === 'string')
+                .map(part => part.text)
+                .join('');
             console.log(`[RizqiBot] Success with model: ${model}`);
-            return data.candidates?.[0]?.content?.parts?.[0]?.text || "Maaf, tidak ada respons.";
+            return text || "Maaf, tidak ada respons.";
         } catch (err) {
             console.warn(`[RizqiBot] Network error with ${model}:`, err.message);
             continue;
